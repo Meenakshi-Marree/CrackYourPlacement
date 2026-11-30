@@ -196,6 +196,7 @@
 | [0231-power-of-two](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0367-valid-perfect-square) |
+| [0371-sum-of-two-integers](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1013-fibonacci-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/1013-fibonacci-number) |
 | [1951-find-the-winner-of-the-circular-game](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/1951-find-the-winner-of-the-circular-game) |
@@ -239,6 +240,7 @@
 | [0231-power-of-two](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
+| [0371-sum-of-two-integers](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0371-sum-of-two-integers) |
 ## Divide and Conquer
 |  |
 | ------- |
