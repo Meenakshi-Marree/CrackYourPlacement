@@ -107,6 +107,7 @@
 | [0217-contains-duplicate](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
+| [0424-longest-repeating-character-replacement](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0496-next-greater-element-i) |
@@ -151,6 +152,7 @@
 | [0344-reverse-string](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0402-remove-k-digits) |
+| [0424-longest-repeating-character-replacement](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0541-reverse-string-ii) |
@@ -405,6 +407,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0424-longest-repeating-character-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
