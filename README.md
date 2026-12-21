@@ -45,6 +45,7 @@
 | [0260-single-number-iii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0456-132-pattern](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -86,6 +87,7 @@
 | [0202-happy-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0541-reverse-string-ii) |
@@ -240,6 +242,7 @@
 | [0162-find-peak-element](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0367-valid-perfect-square) |
 | [0456-132-pattern](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0456-132-pattern) |
 | [0704-binary-search](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0704-binary-search) |
@@ -254,6 +257,7 @@
 | [0231-power-of-two](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0371-sum-of-two-integers) |
 ## Divide and Conquer
 |  |
@@ -499,4 +503,9 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Meenakshi-Marree/CrackYourPlacement/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
