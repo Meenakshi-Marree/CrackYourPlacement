@@ -15,7 +15,7 @@ class Node {
 
 class Solution {
     public Node copyRandomList(Node head) {
-        if (head == null) {
+         if (head == null) {
             return null;
         }
 
@@ -23,45 +23,35 @@ class Solution {
         Node temp = head;
 
         while (temp != null) {
-            Node copy = new Node(temp.val);
-
-            copy.next = temp.next;
-            temp.next = copy;
+            Node copyNode = new Node(temp.val);
+            copyNode.next = temp.next;
+            temp.next = copyNode;
 
             temp = temp.next.next;
         }
 
-        // Step 2: Assign random pointers
-        temp = head;
+        // step 2: connect random pointers
 
-        while (temp != null) {
-            if (temp.random != null) {
-                temp.next.random = temp.random.next;
+        temp =head;
+        while(temp!=null){
+           Node copyNode = temp.next;
+            if(temp.random!=null){
+                copyNode.random = temp.random.next;
             }
-
             temp = temp.next.next;
         }
-
-        // Step 3: Separate original and copied lists
-        Node dummy = new Node(-1);
-        Node copyCurr = dummy;
+        //step 3: sepaarte copy list and original list 
 
         temp = head;
+        Node dummy = new Node(-1);
+        Node res = dummy;
+        while(temp!=null){
+            res.next = temp.next;
+            temp.next = temp.next.next;
 
-        while (temp != null) {
-            Node copy = temp.next;
-
-            // Restore original list
-            temp.next = copy.next;
-
-            // Build copied list
-            copyCurr.next = copy;
-
-            copyCurr = copy;
-
+            res= res.next;
             temp = temp.next;
         }
-
         return dummy.next;
     }
 }
